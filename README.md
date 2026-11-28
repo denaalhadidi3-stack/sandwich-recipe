@@ -12,7 +12,7 @@ A **five-minute** lunch for one person.
 
 1. Spread peanut butter on one slice.
 2. Spread jam on the other.
-3. Put them together and cut.
+3. Put them together and cut it into triangles.
 
 ## For more people
 
